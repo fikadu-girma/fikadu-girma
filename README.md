@@ -12,22 +12,6 @@
 
 <br />
 
-## About
-
-Hi, I'm **Fikadu Girma** (**DevCap**) — a **Software Engineer** based in **Addis Ababa, Ethiopia**.
-
-This profile automatically switches between `dark.svg` and `light.svg` based on your GitHub theme preference.
-
-## Snapshot
-
-| Field | Detail |
-| :--- | :--- |
-| **Name** | Fikadu Girma |
-| **Alias** | DevCap |
-| **Role** | Software Engineer |
-| **Location** | Addis Ababa, Ethiopia |
-| **GitHub** | [@fikadu-girma](https://github.com/fikadu-girma) |
-
 ## Contribution Activity
 
 <div align="center">
